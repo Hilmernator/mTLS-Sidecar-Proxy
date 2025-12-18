@@ -1,0 +1,22 @@
+# Ignore infrastructure and certificates (local-only)
+mtls-proxy-binary
+mtls-upstream-binary
+mtls-certs/
+
+# Terraform state files (contain sensitive data!)
+**/*.tfstate
+**/*.tfstate.*
+**/.terraform/
+**/terraform.tfvars
+**/terraform.tfvars.json
+**/*.auto.tfvars
+**/*.auto.tfvars.json
+
+# Note: .terraform.lock.hcl is intentionally NOT ignored - it should be committed
+
+# Crash log files
+**/crash.log
+**/crash.*.log
+
+# macOS
+.DS_Store

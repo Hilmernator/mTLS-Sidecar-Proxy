@@ -1,0 +1,13 @@
+listen: "0.0.0.0:443"
+upstream: "127.0.0.1:8443"
+
+tls:
+  ca_file: "/etc/mtls-certs/ca.crt"
+  server_cert: "/etc/mtls-certs/server.crt"
+  server_key: "/etc/mtls-certs/server.key"
+  client_cert: "/etc/mtls-certs/client.crt"
+  client_key: "/etc/mtls-certs/client.key"
+
+
+
+  

@@ -1,0 +1,15 @@
+region       = "eu-north-1"
+project_name = "mtls-proxy"
+vpc_cidr     = "10.0.0.0/16"
+public_cidr  = "10.0.1.0/24"
+private_cidr = "10.0.2.0/24"
+az           = "eu-north-1a"
+bucket_name  = "demo-mtls-proxy-s3"
+my_ip_cidr = "set-this"
+
+
+
+tags = {
+  Environment = "Dev"
+  Owner       = "Owner"
+}
